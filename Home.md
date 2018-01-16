@@ -1,3 +1,5 @@
-# Initial setup of this repo 
-* git clone https://github.com/corda/corda
-* ./gradlew deployNodes
+# HowTo run
+* Clone the code
+* cmd: gradlew deployNodes
+* cmd: call kotlin-source\build\nodes\runnodes.bat
+
