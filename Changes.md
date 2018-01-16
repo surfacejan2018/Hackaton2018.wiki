@@ -4,6 +4,9 @@
 * private final Party lender;
 * private final Party borrower;
 * private UniqueIdentifier linearId;
+
+***
+
 **New**
 * private final String ETFName;
 * private final Double quantity;
